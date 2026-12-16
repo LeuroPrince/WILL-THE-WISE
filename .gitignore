@@ -1,0 +1,18 @@
+# Local configuration and sensitive material are never release inputs.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.log
+*.local.*
+config.toml
+credentials.json
+auth.json
+will-sync-state.json
+will-backups/
+.codex/
+.agents/
+__pycache__/
+*.pyc
+_archive/
